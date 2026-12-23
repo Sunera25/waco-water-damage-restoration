@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://waco-water-damage-restoration.netlify.app/sitemap.xml

@@ -1,0 +1,17 @@
+# Netlify config for the Waco Water Damage site.
+# Deploy: drag this folder into Netlify, or connect it as a Git repo.
+# No build command is needed. Publish directory: the folder itself.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "no-referrer-when-downgrade"
+
+# After the first paid call, when the custom domain is bought, add a
+# 301 redirect here from the old Netlify subdomain to the new domain,
+# for example:
+# [[redirects]]
+#   from = "https://waco-water-damage-restoration.netlify.app/*"
+#   to = "https://www.example.com/:splat"
+#   status = 301
+#   force = true
