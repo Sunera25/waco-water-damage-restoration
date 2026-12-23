@@ -2,7 +2,7 @@
 
 Static site for Lead Smart Inc, rank-and-rent, Waco, Texas, Water Damage Removal.
 Built: 23 Dec 2026. Owner: Sunera Sandaruwan, sunerasandaruwan1@gmail.com.
-Status: built, NOT deployed, NOT live. No tracking number yet. Do not send
+Status: DEPLOYED live 24 Dec 2026 at https://sunny-pie-36df49.netlify.app/ (Netlify project sunny-pie-36df49, GitHub Sunera25/waco-water-damage-restoration, branch main). No tracking number yet. Do not send
 homeowners to this site until the Lead Smart tracking number is in place.
 
 ## What is in this folder
@@ -62,7 +62,7 @@ the basis of today's partial check.
    folder onto the drop zone. No build command, no build settings. Publish
    directory is the folder itself.
 2. Netlify gives a subdomain, for example
-   `waco-water-damage-restoration.netlify.app`. The site files currently use
+   `sunny-pie-36df49.netlify.app`. The site files currently use
    that address as the canonical base. If Netlify assigns a different
    subdomain name, replace it everywhere with the command in "Custom domain"
    below, using the assigned subdomain as the new address.
@@ -109,7 +109,7 @@ Lead Smart tracking number, and check the number is answered 24/7.
 3. Replace the old subdomain address everywhere in this folder with the new
    domain, including canonical links, sitemap, robots.txt, and schema URLs.
    From inside this folder, run:
-   `find . -type f \( -name '*.html' -o -name '*.xml' -o -name '*.txt' \) -exec sed -i 's/waco-water-damage-restoration.netlify.app/NEW-DOMAIN-HERE/g' {} +`
+   `find . -type f \( -name '*.html' -o -name '*.xml' -o -name '*.txt' \) -exec sed -i 's/sunny-pie-36df49.netlify.app/NEW-DOMAIN-HERE/g' {} +`
    Replace `NEW-DOMAIN-HERE` with the new domain, without `https://`.
 4. In `netlify.toml`, uncomment the `[[redirects]]` block and replace
    `www.example.com` with the new domain, so the old subdomain 301-redirects

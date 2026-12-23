@@ -11,7 +11,7 @@
 # 301 redirect here from the old Netlify subdomain to the new domain,
 # for example:
 # [[redirects]]
-#   from = "https://waco-water-damage-restoration.netlify.app/*"
+#   from = "https://sunny-pie-36df49.netlify.app/*"
 #   to = "https://www.example.com/:splat"
 #   status = 301
 #   force = true
