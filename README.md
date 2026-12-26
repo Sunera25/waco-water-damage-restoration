@@ -5,9 +5,43 @@ Built: 23 Dec 2026. Owner: Sunera Sandaruwan, sunerasandaruwan1@gmail.com.
 Status: DEPLOYED live 24 Dec 2026 at https://waco-water-damage.netlify.app/ (Netlify project waco-water-damage, renamed 24 Dec 2026 from sunny-pie-36df49, GitHub Sunera25/waco-water-damage-restoration, branch main). No tracking number yet. Do not send
 homeowners to this site until the Lead Smart tracking number is in place.
 
+## Lead Smart approval requirements, 25 Dec 2026
+
+Lead Smart Support emailed 25 Dec 2026 (info@leadsmartinc.com). The email
+checked the link on the application (waco-water-damage.netlify.app) and
+said:
+
+- A custom domain is REQUIRED before approval. A free subdomain such as
+  .netlify.app, .pages.dev, .workers.dev, or .chatgpt.site cannot be
+  approved. The custom domain is the gate to approval, not a purchase
+  after the first paid call. The $0 start plan is dead as written.
+- The site must be live on that custom domain with a Privacy Policy, a
+  Terms of Service page, a dedicated Disclaimer page, and a clear referral
+  disclosure stating that the site connects callers with independent
+  third-party service providers.
+
+- Privacy Policy: done, live since 23 Dec 2026.
+- Terms of Service: added 26 Dec 2026, `terms-of-service.html`, effective
+  26 Dec 2026, operator Sunera Sandaruwan.
+- Disclaimer: added 26 Dec 2026, `disclaimer.html`, dedicated page,
+  effective 26 Dec 2026, operator Sunera Sandaruwan.
+- Referral disclosure, exact sentence used in the footer of every page,
+  in the hero of the home, About, Terms of Service and Disclaimer pages,
+  and in a Referral Disclosure section of the Privacy Policy:
+  "This site connects callers with independent third-party service providers."
+- Site is still on https://waco-water-damage.netlify.app/ until a custom
+  domain is bought. Do NOT reply to Lead Smart with the Netlify subdomain
+  as the finished site, and do NOT claim the custom domain requirement is
+  met until the custom domain is live and the site is deployed on it.
+
+What remains: buy a custom domain for about $12 a year, point it to
+Netlify, replace waco-water-damage.netlify.app with the new domain
+everywhere in this folder, uncomment the 301 redirect in `netlify.toml`,
+redeploy, then reply to Lead Smart Support with the new URL.
+
 ## What is in this folder
 
-14 HTML pages, plus `styles.css`, `sitemap.xml`, `robots.txt`, `netlify.toml`.
+16 HTML pages, plus `styles.css`, `sitemap.xml`, `robots.txt`, `netlify.toml`.
 
 | File | Page |
 |---|---|
@@ -24,13 +58,15 @@ homeowners to this site until the Lead Smart tracking number is in place.
 | `service-areas.html` | Service Areas, 10 towns and 9 ZIPs (898 words) |
 | `about.html` | About, lead-generation disclosure (558 words) |
 | `contact.html` | Contact, Netlify Form, hours 24/7 (331 words) |
-| `privacy-policy.html` | Privacy Policy, effective 23 Dec 2026 (552 words) |
+| `privacy-policy.html` | Privacy Policy, effective 23 Dec 2026 (552 words, plus a Referral Disclosure section added 26 Dec 2026) |
+| `terms-of-service.html` | Terms of Service, effective 26 Dec 2026 (1,161 article words) |
+| `disclaimer.html` | Disclaimer, dedicated page, effective 26 Dec 2026 (870 article words) |
 
 Every service page has one H1 with the keyword, 2–4 H2s, a unique title tag
 and meta description, 5 FAQs with FAQPage schema, a call to action above the
 fold and at the bottom, and related-page links. Home has 6 FAQs. Service Areas
 has 4 FAQs. Schema: ProfessionalService on home, Service schema on the 9
-service pages, FAQPage on 11 pages, BreadcrumbList on all 14 pages.
+service pages, FAQPage on 11 pages, BreadcrumbList on all 16 pages.
 
 ## Payout re-check, 23 Dec 2026 — read this first
 
@@ -99,7 +135,13 @@ breaks if this step is skipped.
 Test after replacing: tap a call button on a phone, check it dials the
 Lead Smart tracking number, and check the number is answered 24/7.
 
-## Custom domain, after the first paid call
+## Custom domain, REQUIRED before Lead Smart approval (25 Dec 2026)
+
+The $0 start plan is dead as written. Lead Smart requires a custom domain
+before approval, so buy the domain NOW, before replying to Lead Smart,
+not after the first paid call. Do NOT buy a domain until the Waco coverage
+is re-checked during 8am to 5pm CST on Mon 28 Dec, per the payout note
+below, and stop if coverage drops below 3 ZIPs or payout below $35.
 
 1. Buy a `.com` domain for about $12 a year, for example
    WacoWaterDamage.com, WaterDamageWacoTX.com, or WacoWaterDamageRestoration.com.
@@ -164,16 +206,16 @@ for Sri Lanka, and tax form (likely W-8BEN).
 
 ## Verification, run on this build
 
-- All 14 pages + styles.css + sitemap.xml + robots.txt + netlify.toml
+- All 16 pages + styles.css + sitemap.xml + robots.txt + netlify.toml
   served locally and returned HTTP 200 with the correct title.
-- 0 errors from the build checks: unique titles (14/14), unique meta
-  descriptions (14/14), one H1 per page, required CTA text on every page,
+- 0 errors from the build checks: unique titles (16/16), unique meta
+  descriptions (16/16), one H1 per page, required CTA text on every page,
   FAQPage on 11 pages, Service schema on 9 pages, ProfessionalService on
-  10 pages, BreadcrumbList on 14 pages, sitemap lists all 14 pages,
-  phone placeholder on all 14 pages, 0 real phone numbers, 0 banned words,
+  10 pages, BreadcrumbList on 16 pages, sitemap lists all 16 pages,
+  phone placeholder on all 16 pages, 0 real phone numbers, 0 banned words,
   0 first-person words in visible copy.
 - Word counts: service pages 899–1,016 visible words each (target 800–1,500),
-  home 1,141, service areas 898, about 558, contact 331, privacy 552.
+  home 1,141, service areas 898, about 558, contact 331, privacy 552, terms of service 1,161 article words, disclaimer 870 article words.
 
 ## Remaining nits and open items
 
